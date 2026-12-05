@@ -162,7 +162,7 @@
         '<div style="border:1px solid #cbd5e1;border-radius:8px;padding:16px;">' + (chosen || '<p>왼쪽 내용을 입력하세요.</p>') + '</div>' +
         '<div style="border:1px solid #cbd5e1;border-radius:8px;padding:16px;"><p>오른쪽 내용을 입력하세요.</p></div></div>'
       : kind === 'callout'
-      ? '<aside style="' + common + 'background:#f0f5ff;border-left:4px solid #6366f1;">' +
+      ? '<aside style="' + common + 'background:#f0f5ff;border-left:4px solid #ee9f66;">' +
         '<p><strong>💡 핵심 내용</strong></p>' + (chosen || '<p>내용을 입력하세요.</p>') + '</aside>'
       : kind === 'divider'
       ? '<hr style="border:0;border-top:1px solid #cbd5e1;margin:24px 0;">'
@@ -278,8 +278,8 @@
   function initVisualEditing() {
     if (!document.body || ready) return;
     const style = document.createElement('style');
-    style.textContent = 'body[contenteditable="true"]{caret-color:#4338ca;outline:0}' +
-      'img.visual-picked{outline:3px solid #6366f1!important;outline-offset:2px;cursor:pointer;}';
+    style.textContent = 'body[contenteditable="true"]{caret-color:#ca7538;outline:0}' +
+      'img.visual-picked{outline:3px solid #ee9f66!important;outline-offset:2px;cursor:pointer;}';
     document.head.appendChild(style);
     document.body.contentEditable = 'true';
     document.body.spellcheck = false;
